@@ -384,3 +384,8 @@ body {
 @media (max-width: 730px) {
     .main-footer { padding-inline: 20px; }
 }
+
+/* Omit the standalone labels above the page content. */
+.main-head {
+    display: none;
+}
