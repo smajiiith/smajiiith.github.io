@@ -389,3 +389,11 @@ body {
 .main-head {
     display: none;
 }
+.main-body img.publication-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    object-fit: contain;
+    object-position: center;
+}
