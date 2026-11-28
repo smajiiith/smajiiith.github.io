@@ -61,6 +61,7 @@ body {
 .nav-bar {
     margin: 8px 35px;
     display: flex;
+    flex-wrap: wrap;
 }
 
 .nav-bar-button {
@@ -100,6 +101,29 @@ body {
     margin: 40px auto;
     padding: 0 35px;
     color: var(--primary);
+}
+
+.patent-list {
+    padding-left: 1.5rem;
+    line-height: 1.6;
+}
+
+.patent-list li {
+    padding: 0.75rem 0 1rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.patent-list h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.patent-list p {
+    margin: 0.25rem 0;
+}
+
+.patent-list a {
+    color: var(--secondary);
 }
 
 /* ================= HOME SECTION ================= */
