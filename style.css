@@ -350,3 +350,37 @@ body {
     #body-top .body-second { font-size: 1rem; }
     .nav-bar { column-gap: 16px; }
 }
+
+
+/* Match the homepage footer on the interior pages. */
+.main-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 10px;
+    background: #14273a;
+    color: white;
+    padding: 23px max(48px, calc((100% - 1240px) / 2));
+    text-align: left;
+    font: 0/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.main-footer::before {
+    content: "Somnath Maji’s Research Group · IIT Hyderabad";
+    margin-right: auto;
+    font-size: .9rem;
+}
+.main-footer a {
+    font-size: .9rem;
+    text-underline-offset: .24em;
+}
+.main-footer a::before {
+    content: "Website by";
+    display: inline-block;
+    margin-right: .3em;
+}
+@media (max-width: 1150px) {
+    .main-footer { padding-inline: 32px; }
+}
+@media (max-width: 730px) {
+    .main-footer { padding-inline: 20px; }
+}
