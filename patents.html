@@ -12,6 +12,43 @@
         <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap"
             rel="stylesheet">
 
+        <style>
+            .patent-list > li {
+                padding: 1.5rem 0;
+                border-bottom: 0;
+            }
+
+            .patent-list > li + li {
+                border-top: 2px solid #b9bbc6;
+            }
+
+            .patent-list .patent-certificate {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr) 10rem;
+                align-items: start;
+                gap: 1rem 2rem;
+            }
+
+            .patent-certificate-link {
+                display: block;
+                width: 100%;
+                max-width: 10rem;
+            }
+
+            .patent-certificate-link img {
+                display: block;
+                box-sizing: border-box;
+                width: 100%;
+                height: auto;
+                border: 1px solid #aaa;
+            }
+
+            @media (max-width: 650px) {
+                .patent-list .patent-certificate {
+                    grid-template-columns: minmax(0, 1fr);
+                }
+            }
+        </style>
     </head>
     <body>
         <!-- HEADER -->
@@ -61,16 +98,30 @@
                     <p><a href="https://indiacos.com/patent/mononuclear-cu-ii-dibromo-complex-towards-o-aminophenol-oxidation-202641111200" target="_blank" rel="noopener" aria-label="View record for application 202641111200">View application record</a></p>
                 </li>
                 <li>
-                    <h2>Ru(II) Polypyridyl Complexes for Selective Cyanide Detection in Aqueous Medium, Method of Preparation Thereof</h2>
-                    <p>Somnath Maji, Anushka Verma, and Manoj Kumar Kumawat</p>
-                    <p>Indian patent 613003 (application 202641057665) · Granted 7 December 2026</p>
-                    <p><a href="https://indiacos.com/patent/ru-ii-polypyridyl-complexes-for-selective-cyanide-detection-in-aqueous-202641057665" target="_blank" rel="noopener" aria-label="View record for application 202641057665">View application record</a></p>
+                    <div class="patent-certificate">
+                        <div>
+                            <h2>Ru(II) Polypyridyl Complexes for Selective Cyanide Detection in Aqueous Medium, Method of Preparation Thereof</h2>
+                            <p>Somnath Maji, Anushka Verma, and Manoj Kumar Kumawat</p>
+                            <p>Indian patent 613003 (application 202641057665) · Granted 7 December 2026</p>
+                            <p><a href="https://indiacos.com/patent/ru-ii-polypyridyl-complexes-for-selective-cyanide-detection-in-aqueous-202641057665" target="_blank" rel="noopener" aria-label="View record for application 202641057665">View application record</a></p>
+                        </div>
+                        <a class="patent-certificate-link" href="images/patents/patent-613003-certificate.png" aria-label="View grant certificate for patent 613003">
+                            <img src="images/patents/patent-613003-certificate.png" alt="" width="563" height="793" loading="lazy">
+                        </a>
+                    </div>
                 </li>
                 <li>
-                    <h2>Ru(II) Complexes and a Method of Preparation Thereof</h2>
-                    <p>Somnath Maji, Anushka Verma, and Sourav Deb</p>
-                    <p>Indian patent 594841 (application 202541134136) · Grant published 10 July 2026</p>
-                    <p><a href="https://indiacos.com/patent/ru-ii-complexes-and-a-method-of-preparation-thereof-202541134136" target="_blank" rel="noopener" aria-label="View record for patent 594841">View patent record</a></p>
+                    <div class="patent-certificate">
+                        <div>
+                            <h2>Ru(II) Complexes and a Method of Preparation Thereof</h2>
+                            <p>Somnath Maji, Anushka Verma, and Sourav Deb</p>
+                            <p>Indian patent 594841 (application 202541134136) · Granted 9 July 2026 · Grant published 10 July 2026</p>
+                            <p><a href="https://indiacos.com/patent/ru-ii-complexes-and-a-method-of-preparation-thereof-202541134136" target="_blank" rel="noopener" aria-label="View record for patent 594841">View patent record</a></p>
+                        </div>
+                        <a class="patent-certificate-link" href="images/patents/patent-594841-certificate.png" aria-label="View grant certificate for patent 594841">
+                            <img src="images/patents/patent-594841-certificate.png" alt="" width="607" height="845" loading="lazy">
+                        </a>
+                    </div>
                 </li>
             </ol>
         </main>
